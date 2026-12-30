@@ -1,0 +1,36 @@
+{
+  "item": {
+    "id": "979800010002",
+    "restype": "watchface",
+    "name": "MinimalKoH_Band11",
+    "description": "한 줄 가로 배열이 화면 폭을 꽉 채우는 미니멀 가로형 디지털 워치페이스.\n· 시간: HH MM 한 줄 (흰색 시, 그레이 분, 초협체 Sofia Sans Extra Condensed)\n· 날짜: 월/일 + 한글 요일 (일~토)\n· 상단: 번개 아이콘 + 배터리 잔량 0–100%\n· 샤오미 스마트 밴드 11 (212×520) 전용 네이티브 .bin — 실기기에서 설치·표시 확인 완료\n· 글꼴: Sofia Sans Extra Condensed, Noto Sans KR (OFL 오픈 라이선스)\nAOD(상시표시) 없음 — 화면이 꺼지면 밴드 기본 동작을 따릅니다.\n\nMinimal horizontal digital watchface — one bold line fills the width.\n· Time: one-line HH MM (white hour, grey minute, Sofia Sans Extra Condensed)\n· Date: MM/DD + Korean weekday (Sun–Sat)\n· Top: lightning icon + battery 0–100%\n· Native .bin for Xiaomi Smart Band 11 (212×520), tested on a real device\n· Fonts: Sofia Sans Extra Condensed, Noto Sans KR (SIL Open Font License)\nNo AOD (always-on display) — the band's default behaviour applies when the screen sleeps.",
+    "preview": [
+      "preview_01_device.png",
+      "preview_02_states.png",
+      "preview_03_details.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "haruhana",
+        "bindABAccount": false
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "1.0.0",
+      "versionCode": 65536,
+      "file_name": "band11_watchface_ko_horiz_v2.bin"
+    }
+  },
+  "ext": {
+    "i18n": {
+      "en": {
+        "description": "Minimal horizontal digital watchface — one bold line fills the width.\n· Time: one-line HH MM (white hour, grey minute, Sofia Sans Extra Condensed)\n· Date: MM/DD + Korean weekday (Sun–Sat)\n· Top: lightning icon + battery 0–100%\n· Native .bin for Xiaomi Smart Band 11 (212×520), tested on a real device\n· Fonts: Sofia Sans Extra Condensed, Noto Sans KR (SIL Open Font License)\nNo AOD (always-on display) — the band's default behaviour applies when the screen sleeps."
+      }
+    }
+  }
+}
